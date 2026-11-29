@@ -1,15 +1,21 @@
 package com.example.model;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Armazem {
     private Endereco endereco;
     private String nome;
     private int capacidadeArmazenamento;
+    private List<Produto> produtosEstocados;
 
     //construtor padrão
     public Armazem(){
         System.out.println("Sem endereço");
         setNome("A definir");
         setCapacidadeArmazenamento(0);
+
+        produtosEstocados = new ArrayList<>();
     }
 
     //construtor parametrizado
@@ -18,7 +24,29 @@ public class Armazem {
         setNome(nome);
         setCapacidadeArmazenamento(capacidadeArmazenamento);
         System.out.println("Armazem criado!");
+
+        produtosEstocados = new ArrayList<>();
     }
+
+
+    public void adicionarProduto(Produto produto){
+        if(produtosEstocados.size() <= getCapacidadeArmazenamento()){
+            produtosEstocados.add(produto);
+            System.out.println("Produto adicionado!");
+        }
+        else {
+            System.out.println("Armazém cheio!");
+        }
+    }
+
+    public void mostrarArmazem(){
+        for (Produto produto : produtosEstocados) {
+            produto.mostrarDetalhes();
+        }
+    }
+
+
+
 
     //get e set
     public Endereco getEndereco(){ return endereco; }
@@ -37,4 +65,6 @@ public class Armazem {
             this.capacidadeArmazenamento = capacidadeArmazenamento;
         }
     }
+
+    
 }

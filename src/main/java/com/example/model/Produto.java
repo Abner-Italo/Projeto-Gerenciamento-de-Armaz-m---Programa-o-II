@@ -1,6 +1,6 @@
 package com.example.model;
 
-public class Produto {
+public abstract class Produto {
     private String nome;
     private String descricao;
     private double preco;
@@ -29,6 +29,18 @@ public class Produto {
         setTempoSeparacao(tempoSeparacao);
         System.out.println("Produto criado!");
     }
+
+
+    public void mostrarDetalhes(){
+        System.out.println("-----------------------");
+        System.out.println("Nome: " + getNome());
+        System.out.println("Descrição: " + getDescricao());
+        System.out.println("Preço: " + getPreco());
+        System.out.println("Tempo de separação: " + getTempoSeparacao() + " minutos");
+        System.out.println("-----------------------");
+    }
+
+
 
     //get e set
     public String getNome() {

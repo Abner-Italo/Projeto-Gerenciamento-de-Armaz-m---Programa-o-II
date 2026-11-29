@@ -1,4 +1,10 @@
-package com.example; 
+package com.example;
+
+import com.example.model.Alimento;
+import com.example.model.Armazem;
+import com.example.model.Endereco;
+import com.example.model.Gerente;
+import com.example.model.Produto;
 
 //import javafx.application.Application;
 //import javafx.fxml.FXMLLoader;
@@ -39,6 +45,18 @@ package com.example;
 
 public class App{
     public static void main(String[] args) {
-        System.out.println("OI");
+        
+        Gerente Abner = new Gerente("Abner", 18);
+        Endereco Alcindo = new Endereco(20, "Alcindo", "Belém");
+        Armazem a1 = new Armazem(Alcindo, "Localhost", 3);
+        Produto sardinha = new Alimento();
+        
+
+        Abner.adicionarArmazem(a1);
+        a1.adicionarProduto(sardinha);
+
+        a1.mostrarArmazem();
+
+
     }
 }
