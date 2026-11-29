@@ -11,8 +11,8 @@ public abstract class ProdutoPerecivel extends Produto{
     }
     
     //construtor parametrizado
-    public ProdutoPerecivel(String nome, String descricao, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, String dataValidade, int temperaturaConservacao){
-        super(nome, descricao, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao);
+    public ProdutoPerecivel(String nome, int id, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, String dataValidade, int temperaturaConservacao){
+        super(nome, id, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao);
         setDataValidade(dataValidade);
         setTemperaturaConservacao(temperaturaConservacao);
     }

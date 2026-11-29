@@ -1,6 +1,6 @@
 package com.example.model;
 
-public class Eletronico extends Produto{
+public class Eletronico extends Produto implements Fragil{
     private int voltagem;
     private int tempoGarantia;
 
@@ -14,11 +14,21 @@ public class Eletronico extends Produto{
     }
 
     //construtor parametrizado
-    public Eletronico(String nome, String descricao, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, int voltagem, int tempoGarantia){
-        super(nome, descricao, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao);
+    public Eletronico(String nome, int id, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, int voltagem, int tempoGarantia){
+        super(nome, id, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao);
         setVoltagem(voltagem);
         setTempoGarantia(tempoGarantia);
         System.out.println("Eletrônico criado!");
+    }
+
+    @Override 
+    public double getTaxaEmbalagemEspecial(){
+        return 15;
+    }
+
+    @Override
+    public String getInstrucoesManuseio() {
+        return "Manter longe de impactos.";
     }
 
     public int getVoltagem() {

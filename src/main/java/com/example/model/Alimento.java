@@ -13,8 +13,8 @@ public class Alimento extends ProdutoPerecivel{
     }
 
     //construtor parametrizado
-    public Alimento(String nome, String descricao, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, String dataValidade, int temperaturaConservacao, String categoria, boolean organico){
-        super(nome, descricao, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao, dataValidade, temperaturaConservacao);
+    public Alimento(String nome, int id, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao, String dataValidade, int temperaturaConservacao, String categoria, boolean organico){
+        super(nome, id, preco, peso, quantidadeEstoque, estoqueMinimo, tempoSeparacao, dataValidade, temperaturaConservacao);
         setCategoria(categoria);
         setOrganico(organico);
         System.out.println("Alimento criado!");

@@ -2,7 +2,7 @@ package com.example.model;
 
 public abstract class Produto {
     private String nome;
-    private String descricao;
+    private int id;
     private double preco;
     private int peso;
     private int quantidadeEstoque;
@@ -12,7 +12,7 @@ public abstract class Produto {
     //construtor padrão
     public Produto(){
         setNome("A definir");
-        setDescricao("Não definido");
+        this.id = 0;
         this.quantidadeEstoque = 0;
         this.estoqueMinimo = 0;
         this.tempoSeparacao = 0;
@@ -20,9 +20,9 @@ public abstract class Produto {
     }
 
     //construtor parametrizado
-    public Produto(String nome, String descricao, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao){
+    public Produto(String nome, int id, double preco, int peso, int quantidadeEstoque, int estoqueMinimo, int tempoSeparacao){
         setNome(nome);
-        setDescricao(descricao);
+        setId(id);
         setPeso(peso);
         setQuantidadeEstoque(quantidadeEstoque);
         setEstoqueMinimo(estoqueMinimo);
@@ -34,7 +34,7 @@ public abstract class Produto {
     public void mostrarDetalhes(){
         System.out.println("-----------------------");
         System.out.println("Nome: " + getNome());
-        System.out.println("Descrição: " + getDescricao());
+        System.out.println("Descrição: " + getId());
         System.out.println("Preço: " + getPreco());
         System.out.println("Tempo de separação: " + getTempoSeparacao() + " minutos");
         System.out.println("-----------------------");
@@ -51,12 +51,15 @@ public abstract class Produto {
         this.nome = nome;
     }
 
-    public String getDescricao() {
-        return descricao;
+    public int getId() {
+        return id;
     }
 
-    public void setDescricao(String descricao) {
-            this.descricao = descricao;
+    
+    public void setId(int id) {
+        if(id > 0){    
+            this.id = id;
+        }
     }
 
     public double getPreco() {

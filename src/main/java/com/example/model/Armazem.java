@@ -3,7 +3,7 @@ package com.example.model;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Armazem {
+public class Armazem implements GerenciavelEstoque{
     private Endereco endereco;
     private String nome;
     private int capacidadeArmazenamento;
@@ -29,6 +29,7 @@ public class Armazem {
     }
 
 
+    @Override 
     public void adicionarProduto(Produto produto){
         if(produtosEstocados.size() <= getCapacidadeArmazenamento()){
             produtosEstocados.add(produto);
@@ -44,6 +45,26 @@ public class Armazem {
             produto.mostrarDetalhes();
         }
     }
+
+
+    @Override
+    public void removerProduto(int id) {
+        boolean removido = false;
+        for (Produto produto : produtosEstocados) {
+            if(produto.getId() == id){
+                produtosEstocados.remove(produto);
+                System.out.println(produto.getNome() + " foi removido do Armazém.");
+                removido = true;
+            }
+        }
+        if(removido == false){ System.out.println("Produto não encontrado."); }
+    }
+
+    @Override
+    public Produto buscarProduto(int id) {
+        return null;
+    }
+
 
 
 
