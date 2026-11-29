@@ -50,12 +50,17 @@ public class App{
         Endereco Alcindo = new Endereco(20, "Alcindo", "Belém");
         Armazem a1 = new Armazem(Alcindo, "Localhost", 3);
         Produto sardinha = new Alimento();
+        Produto sardinha2 = new Alimento();
         
 
         Abner.adicionarArmazem(a1);
         a1.adicionarProduto(sardinha);
+        a1.adicionarProduto(sardinha2);
 
         a1.mostrarArmazem();
+
+        
+
 
 
     }

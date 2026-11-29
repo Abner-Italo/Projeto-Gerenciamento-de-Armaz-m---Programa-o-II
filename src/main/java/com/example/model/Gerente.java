@@ -27,6 +27,8 @@ public class Gerente extends Usuario{
         System.out.println("Armazém adicionado!");
     }
 
+    
+
     public void mostrarDetalhes(){
         System.out.println("--------------------");
         System.out.println("Nome: " + getNome());
