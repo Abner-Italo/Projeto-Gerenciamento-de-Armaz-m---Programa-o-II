@@ -20,9 +20,6 @@ public class Bebida extends ProdutoPerecivel implements Fragil{
         System.out.println("Bebida criada!");
     }
 
-
-
-
     @Override
     public double getTaxaEmbalagemEspecial() {
         return 8.0;
@@ -32,7 +29,6 @@ public class Bebida extends ProdutoPerecivel implements Fragil{
     public String getInstrucoesManuseio() {
         return "Transportar na posição vertical.";
     }
-
 
 
     //get e set

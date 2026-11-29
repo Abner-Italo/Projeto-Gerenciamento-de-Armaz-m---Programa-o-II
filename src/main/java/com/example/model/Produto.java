@@ -41,12 +41,10 @@ public abstract class Produto {
     }
 
 
-
     //get e set
     public String getNome() {
         return nome;
     }
-
     public void setNome(String nome) {
         this.nome = nome;
     }
@@ -54,8 +52,6 @@ public abstract class Produto {
     public int getId() {
         return id;
     }
-
-    
     public void setId(int id) {
         if(id > 0){    
             this.id = id;
@@ -65,7 +61,6 @@ public abstract class Produto {
     public double getPreco() {
         return preco;
     }
-
     public void setPreco(double preco) {
         if(preco >= 0){
             this.preco = preco;
@@ -76,7 +71,6 @@ public abstract class Produto {
     public int getPeso() {
         return peso;
     }
-
     public void setPeso(int peso) {
         if(peso > 0){
             this.peso = peso;
@@ -86,7 +80,6 @@ public abstract class Produto {
     public int getQuantidadeEstoque() {
         return quantidadeEstoque;
     }
-
     public void setQuantidadeEstoque(int quantidadeEstoque) {
         if(quantidadeEstoque > 0){
             this.quantidadeEstoque = quantidadeEstoque;
@@ -96,7 +89,6 @@ public abstract class Produto {
     public int getEstoqueMinimo() {
         return estoqueMinimo;
     }
-
     public void setEstoqueMinimo(int estoqueMinimo) {
         if(estoqueMinimo > 0){
             this.estoqueMinimo = estoqueMinimo;
@@ -106,14 +98,10 @@ public abstract class Produto {
     public int getTempoSeparacao() {
         return tempoSeparacao;
     }
-
     public void setTempoSeparacao(int tempoSeparacao) {
         if(tempoSeparacao > 0){
             this.tempoSeparacao = tempoSeparacao;
         }
     }
-
-    
-
     
 }

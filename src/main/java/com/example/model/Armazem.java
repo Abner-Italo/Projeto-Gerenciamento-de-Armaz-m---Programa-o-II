@@ -65,10 +65,6 @@ public class Armazem implements GerenciavelEstoque{
         return null;
     }
 
-
-
-
-
     //get e set
     public Endereco getEndereco(){ return endereco; }
     public void setEndereco(Endereco endereco){

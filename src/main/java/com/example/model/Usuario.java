@@ -16,6 +16,8 @@ public abstract class Usuario {
         setIdade(idade);
     }
 
+
+    //get e set
     public String getNome() {
         return nome;
     }
