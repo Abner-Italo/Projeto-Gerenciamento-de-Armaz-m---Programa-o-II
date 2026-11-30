@@ -1,118 +1,206 @@
-```markdown
+
+<div align="center">
+
 # 📦 Projeto Armazém
 
-Sistema de **gestão de armazém** desenvolvido para a disciplina **Programação 2**, do curso de Engenharia de Computação do **Centro Universitário do Estado do Pará (CESUPA)**, sob orientação do professor **Pedro Girotto**.
+### Sistema de Gerenciamento de Armazém
 
-O sistema permite que dois tipos de usuários — **Gerente do Armazém** e **Cliente** — interajam com um controle simplificado de estoque e pedidos. A aplicação utiliza **JavaFX** e aplica conceitos de **Programação Orientada a Objetos (POO)**.
+Desenvolvido para a disciplina de **Programação 2** — Engenharia de Computação | CESUPA
 
----
+<br>
 
-## 👥 Equipe
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-3776AB?style=for-the-badge&logo=java&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![POO](https://img.shields.io/badge/POO-Orientação_a_Objetos-6A5ACD?style=for-the-badge)
 
-- **Abner Italo**
-- **Jose Martins**
-- **Jean Yves**
-
----
-
-## 🛠️ Tecnologias e requisitos
-
-- **Java:** JDK 17 ou superior
-- **Maven:** 3.8 ou superior
-- **JavaFX:** Interface gráfica
-- **POO:** Estruturação e organização do código
-
-> **Importante:** É necessária conexão com a internet na primeira execução para que o Maven baixe as dependências do JavaFX.
+</div>
 
 ---
 
-## 🚀 Como executar
+## 📖 Sobre o projeto
 
-### 1. Clonar o repositório
+O **Projeto Armazém** é um sistema de gerenciamento de estoque e pedidos desenvolvido em Java, utilizando JavaFX para a construção da interface gráfica.
 
-    git clone <url-do-repositorio>
-    cd armazem
+A aplicação permite a interação entre dois tipos de usuários:
 
-### 2. Executar o projeto
+- 🏭 **Gerente do Armazém:** responsável pelo gerenciamento de armazéns, produtos e estoque.
+- 🛒 **Cliente:** responsável por consultar produtos disponíveis e realizar pedidos.
 
-    mvn clean javafx:run
-
-### 3. Acessar o sistema
-
-Na tela de login, escolha o perfil, informe **nome, e-mail e senha** e clique em **Cadastrar**. Em seguida, clique em **Entrar**.
-
-### Executando pela IDE
-
-- **IntelliJ IDEA / Eclipse / VS Code:** importe o projeto como Maven e execute a classe `ui.App` ou utilize a meta `javafx:run`.
-- Caso ocorram erros relacionados aos módulos JavaFX, prefira executar pela meta Maven `javafx:run`.
+O projeto foi desenvolvido aplicando conceitos fundamentais de **Programação Orientada a Objetos (POO)**.
 
 ---
 
 ## ⚙️ Funcionalidades
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🏭 Gerente do Armazém
 
-- **Cadastro e edição de armazéns**, incluindo nome, endereço e capacidade máxima.
-- **Cadastro de produtos** dos tipos Alimento, Bebida e Eletrônico.
-- **Edição, remoção e reabastecimento** de produtos.
-- **Controle de validade** para produtos perecíveis.
-- **Alertas visuais** para produtos vencidos e estoque baixo.
-- **Monitoramento da ocupação** do armazém (peso ocupado, capacidade e espaço disponível).
-- **Salvamento das alterações** realizadas.
+- Cadastro e edição de armazéns.
+- Cadastro de produtos.
+- Edição e remoção de produtos.
+- Reabastecimento de estoque.
+- Controle de validade de produtos perecíveis.
+- Alertas de estoque baixo e produtos vencidos.
+- Monitoramento da capacidade do armazém.
+- Salvamento das alterações realizadas.
+
+</td>
+<td width="50%" valign="top">
 
 ### 🛒 Cliente
 
 - Visualização dos armazéns cadastrados.
-- Consulta dos produtos disponíveis em cada armazém.
-- **Montagem de pedidos** com quantidades personalizadas.
-- Soma automática de quantidades ao adicionar um produto já existente no pedido.
-- **Exibição do valor total** e do tempo estimado de espera.
-- **Finalização de pedidos** com baixa automática no estoque.
+- Consulta de produtos disponíveis.
+- Montagem de pedidos personalizados.
+- Controle de quantidades dos produtos.
+- Cálculo automático do valor total.
+- Estimativa do tempo de espera.
+- Finalização de pedidos.
+- Atualização automática do estoque.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
+|:---:|---|
+| ☕ Java | Linguagem de programação |
+| 🎨 JavaFX | Desenvolvimento da interface gráfica |
+| 📦 Maven | Gerenciamento de dependências e execução |
+| 🧩 POO | Organização e estruturação do sistema |
+
+### Requisitos
+
+- JDK 17 ou superior.
+- Maven 3.8 ou superior.
+- Conexão com a internet na primeira execução para baixar as dependências.
+
+---
+
+## 🚀 Como executar o projeto
+
+**1. Clone o repositório**
+
+```bash
+git clone <url-do-repositorio>
+```
+
+**2. Entre na pasta do projeto**
+
+```bash
+cd armazem
+```
+
+**3. Execute a aplicação**
+
+```bash
+mvn clean javafx:run
+```
+
+**4. Acesse o sistema**
+
+Na tela de login, escolha o perfil desejado, informe nome, e-mail e senha e realize o cadastro. Em seguida, clique em **Entrar**.
+
+> 💡 Também é possível importar o projeto em uma IDE compatível com Maven, como IntelliJ IDEA, Eclipse ou VS Code.
 
 ---
 
 ## 📁 Estrutura do projeto
 
-    armazem/
-    ├── pom.xml
-    ├── README.md
-    └── src/main/java/
-        ├── modelo/              # Regras de negócio
-        │   ├── Usuario, Cliente, GerenteArmazem
-        │   ├── Produto, ProdutoPerecivel, Alimento, Bebida, Eletronico
-        │   ├── Armazem, Endereco, Pedido, ItemPedido, StatusPedido
-        │   ├── Fragil, GerenciavelEstoque, Persistivel
-        │   ├── Repositorio
-        │   └── Validacao
-        │
-        └── ui/                  # Interface gráfica JavaFX
-            ├── App
-            ├── LoginController
-            ├── GerenteController
-            ├── ClienteController
-            ├── Alertas
-            └── Util
-
----
-
-## 🧠 Conceitos de POO aplicados
-
-| **Conceito** | **Aplicação no projeto** |
-|---|---|
-| **Encapsulamento e validação** | Atributos privados; setters e construtores validam via `Validacao` (RN01) |
-| **Sobrecarga de construtores** | Construtores padrão e parametrizados nas classes concretas |
-| **Herança multinível** | `Produto` → `ProdutoPerecivel` → `Alimento` / `Bebida` |
-| **Classes abstratas** | `Usuario`, `Produto`, `ProdutoPerecivel` |
-| **Reuso da superclasse** | Uso de `super(...)` e `super.exibirDetalhes()` |
-| **Polimorfismo** | Sobrescrita de `calcularTaxaManuseio()`, `exibirDetalhes()` e `isVencido()` |
-| **Sobrecarga de método** | `reabastecer(int)` e `reabastecer(int, LocalDate)` |
-| **Upcast, downcast e `instanceof`** | Listas de `Produto` e `Usuario` |
-| **Interfaces** | `Fragil`, `GerenciavelEstoque` e `Persistivel` |
-| **Composição** | `Armazem` cria seu `Endereco`; `Pedido` cria sua lista de `ItemPedido` |
-| **Agregação** | Relações entre `Armazem`, `Produto`, `Pedido`, `Cliente` e `GerenteArmazem` |
-| **Coleções** | Uso de `ArrayList` para produtos, itens, armazéns, usuários e pedidos |
-
----
-
-**Projeto acadêmico — Programação 2 | CESUPA**
+```text
+armazem/
+│
+├── pom.xml
+├── README.md
+│
+└── src/
+    └── main/
+        └── java/
+            │
+            ├── modelo/
+            │   ├── Usuario
+            │   ├── Cliente
+            │   ├── GerenteArmazem
+            │   ├── Produto
+            │   ├── ProdutoPerecivel
+            │   ├── Alimento
+            │   ├── Bebida
+            │   ├── Eletronico
+            │   ├── Armazem
+            │   ├── Endereco
+            │   ├── Pedido
+            │   ├── ItemPedido
+            │   ├── StatusPedido
+            │   ├── Fragil
+            │   ├── GerenciavelEstoque
+            │   ├── Persistivel
+            │   ├── Repositorio
+            │   └── Validacao
+            │
+            └── ui/
+                ├── App
+                ├── LoginController
+                ├── GerenteController
+                ├── ClienteController
+                ├── Alertas
+                └── Util
 ```
+
+---
+
+## 🧠 Conceitos de Programação Orientada a Objetos
+
+O desenvolvimento do sistema utiliza diversos conceitos de POO:
+
+| Conceito | Aplicação |
+|---|---|
+| **Encapsulamento** | Atributos privados e validação de dados. |
+| **Herança** | Especialização de produtos e usuários. |
+| **Polimorfismo** | Sobrescrita de métodos nas classes derivadas. |
+| **Abstração** | Classes abstratas `Usuario`, `Produto` e `ProdutoPerecivel`. |
+| **Sobrecarga** | Construtores e métodos com diferentes parâmetros. |
+| **Interfaces** | `Fragil`, `GerenciavelEstoque` e `Persistivel`. |
+| **Composição** | Relação entre `Armazem` e `Endereco`, e entre `Pedido` e `ItemPedido`. |
+| **Agregação** | Relacionamento entre entidades do sistema. |
+| **Coleções** | Utilização de `ArrayList` para armazenar objetos. |
+| **Casting** | Upcasting, downcasting e utilização de `instanceof`. |
+
+---
+
+## 👥 Equipe de desenvolvimento
+
+<div align="center">
+
+| Integrante |
+|:---:|
+| Abner Italo |
+| Jose Martins |
+| Jean Yves |
+
+</div>
+
+---
+
+<div align="center">
+
+### 🎓 Projeto acadêmico
+
+**Programação 2 — Engenharia de Computação**
+
+**Centro Universitário do Estado do Pará (CESUPA)**
+
+Professor orientador: **Pedro Girotto**
+
+<br>
+
+*Desenvolvido com ☕ Java e dedicação.*
+
+</div>
